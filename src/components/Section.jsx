@@ -15,9 +15,9 @@ const Section = ({ slant = 'left', children, title, className, id }) => {
         desktop: 'polygon(0 0, 100% 0, 100% 42%, 0% 95%)',
         },
         right: {
-        mobile: 'polygon(0 0, 100% 0, 100% 70%, 0% 40%)',
-        tablet: 'polygon(0 0, 100% 0, 100% 95%, 0% 48%)',
-        desktop: 'polygon(0 0, 100% 0, 100% 95%, 0% 42%)',
+        mobile: 'polygon(0 0, 100% 0, 100% 62%, 0% 48%)',
+        tablet: 'polygon(0 0, 100% 0, 100% 88%, 0% 58%)',
+        desktop: 'polygon(0 0, 100% 0, 100% 88%, 0% 55%)',
         }
     };
 

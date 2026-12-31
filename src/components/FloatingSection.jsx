@@ -20,9 +20,9 @@ const FloatingSection = ({
       desktop: "polygon(0 25%, 100% 0, 100% 100%, 0 100%)",
     },
     right: {
-      mobile: "polygon(0 0, 100% 10%, 100% 100%, 0 100%)",
-      tablet: "polygon(0 0, 100% 15%, 100% 100%, 0 100%)",
-      desktop: "polygon(0 0, 100% 30%, 100% 100%, 0 100%)",
+      mobile: "polygon(0 0, 100% 6%, 100% 100%, 0 100%)",
+      tablet: "polygon(0 0, 100% 10%, 100% 100%, 0 100%)",
+      desktop: "polygon(0 0, 100% 18%, 100% 100%, 0 100%)",
     },
   };
 

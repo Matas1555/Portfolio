@@ -206,11 +206,6 @@
         box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
     }
 
-    /* Proficiency bar animation */
-    .proficiency-bar {
-        transition: width 0.8s ease-out;
-    }
-
     /* Tab hover effects */
     .skill-tab {
         transition: all 0.2s ease-out;
